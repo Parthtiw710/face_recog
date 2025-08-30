@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h2>Capture Images</h2>
+<form id="captureForm" method="post">
+    {% csrf_token %}
+    <label>Name: <input type="text" name="name" required></label>
+    <video id="video" width="640" height="480" autoplay></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+    <button type="button" onclick="capture()">Capture Image</button>
+    <button type="submit">Submit</button>
+</form>
+<script src="{% static 'js/capture.js' %}">
+    
+</script>
+{% endblock %}

@@ -1,0 +1,18 @@
+# Django + deployment
+Django>=4.0,<5.0
+gunicorn
+whitenoise
+psycopg2-binary
+dj-database-url
+
+# Core dependencies
+opencv-python
+ultralytics==8.0.196
+facenet-pytorch==2.5.3
+numpy==1.24.3
+pandas==2.0.3
+pillow==10.0.0
+
+# Torch + vision
+torch==2.0.1
+torchvision==0.15.2

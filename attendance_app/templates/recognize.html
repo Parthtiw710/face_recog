@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h2>Take Attendance</h2>
+<form id="recognizeForm" method="post"  enctype="multipart/form-data">
+    {% csrf_token %}
+    <video id="video" width="640" height="480" autoplay></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+    <button type="button" onclick="recognize()">Recognize</button>
+</form>
+<script src="{% static 'js/recognize.js' %}"></script>
+{% endblock %}
